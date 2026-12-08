@@ -1,8 +1,6 @@
-@import "clearfix";
-@import "font-face";
-@import "media";
-@import "text-gradient";
-@import "px-to-vh";
-@import "px-to-vw";
-@import "visually-hidden";
-    
+@forward "clearfix";
+@forward "media";
+@forward "text-gradient";
+@forward "px-to-vh";
+@forward "px-to-vw";
+@forward "visually-hidden";

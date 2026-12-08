@@ -1,5 +1,7 @@
-@mixin text-gradient($gradient, $main-color: null){
-  color: $color-theme;
+@mixin text-gradient($gradient, $main-color: null) {
+  @if $main-color {
+    color: $main-color;
+  }
   @supports (-webkit-background-clip: text) {
     background-image: $gradient;
     -webkit-background-clip: text;

@@ -1,3 +1,5 @@
+@use 'sass:math';
+
 @function px-to-vw($sizeBase, $sizeScreen) {
-  @return ($sizeBase / $sizeScreen) * 100vw
+  @return math.div($sizeBase, $sizeScreen) * 100vw;
 }

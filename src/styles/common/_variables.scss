@@ -1,4 +1,4 @@
-$font-family-base: 'Inter-Regular', sans-serif;
+$font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 
 $font-weight-thin: 100;          // Thin (Hairline)
 $font-weight-extra-light: 200;   // Extra Light (Ultra Light)
@@ -16,7 +16,7 @@ $font-weight-base: $font-weight-normal;
 $color-background-primary: #FEFEFE;
 $color-background-secondary: #8994a3;
 
-$color-text-primary: #10161f;;
+$color-text-primary: #10161f;
 $color-text-secondary: #1d2633;
 
 $color-svg-icon: #45aef5;

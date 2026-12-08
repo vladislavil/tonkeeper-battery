@@ -3,6 +3,13 @@ import { resolve } from 'path';
 
 export default defineConfig(({ command }) => ({
     base: './',
+    css: {
+        preprocessorOptions: {
+            scss: {
+                api: 'modern-compiler',
+            },
+        },
+    },
     server: {
         open: true,
         host: '127.0.0.1',
