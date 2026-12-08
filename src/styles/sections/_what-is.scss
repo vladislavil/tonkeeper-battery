@@ -1,9 +1,9 @@
 section.main__what-is {
-    padding: 15px 0;  
-    margin-bottom: 20px;   
+    padding: 15px 0;
+    margin-bottom: 20px;
 
     .what-is__description {
-        margin-bottom: 20px;
+        margin-bottom: 25px;
     }
 
     .what-is__title {
@@ -31,7 +31,7 @@ section.main__what-is {
         border-radius: 15px;
         background-color: $color-background-secondary;
 
-        background: 
+        background:
         linear-gradient($color-background-secondary 0 0) padding-box,
         linear-gradient($color-svg-icon, $color-background-primary) border-box;
         border: 1px solid transparent;
